@@ -1,0 +1,53 @@
+# Desafio: Análise Educativa sobre Phishing
+**Autor:** eglon
+**Curso:** DIO Cybersecurity
+---
+📌
+##
+Sobre o Projeto
+Este repositório foi criado para o desafio da DIO.
+O objetivo é estudar o conceito de **phishing** de forma **ética e educativa**,
+recriando cenários em ambiente controlado e documentando as técnicas de defesa.
+⚠️Todo**Aviso:**
+este projeto não contém scripts ou páginas maliciosas.
+o conteúdo é apenas para **aprendizado** e **conscientização**.
+---
+🎯
+##
+Objetivos de Aprendizagem
+- Entender o conceito e o fluxo de um ataque de phishing.
+- Documentar o raciocínio técnico de forma clara.
+- Utilizar o GitHub para versionamento e exposição do projeto.
+- Apresentar medidas de prevenção e mitigação.
+---
+📂 Estrutura do Repositório
+##
+---
+🖼️
+##
+Demonstração
+Exemplo de captura de tela de uma simulação (mock seguro):
+![Exemplo de página mock](images/mockup-homepage.png)
+---
+🛡️
+##
+Mitigações
+- Usar **2FA** em todas as contas.
+- Conferir URLs antes de clicar.
+- Implementar SPF, DKIM e DMARC no e-mail corporativo.
+- Treinar usuários contra engenharia social.
+---
+📚
+##
+Referências
+- [DIO – Desafio Phishing](https://github.com/cassiano-dio/cibersecurity-
+desafio-phishing)
+- [Documentação do GitHub](https://docs.github.com/)
+- Slides do curso "Criando um Phishing com Kali Linux"
+---
+✅
+✔️
+##
+Status do Projeto
+Finalizado
+(versão educativa e segura).
